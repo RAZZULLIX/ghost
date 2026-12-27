@@ -28,4 +28,6 @@ Contributing
 Contributions are welcome. Please fork the repository, create a feature branch, and submit a pull request.
 
 License
-This project is licensed under GPL 3.0.
+Copyright (c) 2026 LABORATORI RAZZULLIX SRL <https://laboratorirazzullix.it>.
+This project is licensed under the GNU General Public License v3.0 or later.
+See LICENSE for the full terms.
